@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="Optimization Techniques: Big-M, VAM and MODI" /></p>
+
 # Optimization Techniques Assignment
 
 **Submit this PDF:** [OT_Assignment_Report.pdf](OT_Assignment_Report.pdf)
